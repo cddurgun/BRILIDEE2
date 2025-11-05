@@ -1,0 +1,21 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary Files
+*.tmp
+*.log
+
+# Local Configuration (if added later)
+config.local.php
+
+# Uploaded Images (optional - remove if you want to track images)
+# images/*.jpg
+# images/*.png
